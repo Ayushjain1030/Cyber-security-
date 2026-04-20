@@ -2,7 +2,7 @@
 
 ---
 
-## 🚀 Topics Covered  
+## 🚀 Topics Covered  (important)
 - Network Security  
 - Web Application Security  
 - Cryptography  
